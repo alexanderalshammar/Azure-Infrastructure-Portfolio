@@ -108,7 +108,7 @@ Get-AzVMUsage -Location "austriaeast" |
 ```powershell
 $rgName   = "az104-rg-austriaeast"
 $location = "austriaeast"
-$sasUri   = "[https://scriptbigboi.blob.core.windows.net/scripts/installiis.ps1](https://scriptbigboi.blob.core.windows.net/scripts/installiis.ps1)?<SAS-TOKEN>"
+$sasUri   = "[https://script.blob.core.windows.net/scripts/installiis.ps1](https://script.blob.core.windows.net/scripts/installiis.ps1)?<SAS-TOKEN>"
 
 Set-AzVMCustomScriptExtension `
     -ResourceGroupName $rgName `
@@ -153,7 +153,7 @@ Istället för att hårdkoda PowerShell-kommandon i klartext inuti mallen använ
     "typeHandlerVersion": "1.10",
     "settings": {
       "fileUris": [
-        "[https://scriptbigboi.blob.core.windows.net/scripts/installiis.ps1](https://scriptbigboi.blob.core.windows.net/scripts/installiis.ps1)?<SAS-TOKEN>"
+        "[https://script.blob.core.windows.net/scripts/installiis.ps1](https://script.blob.core.windows.net/scripts/installiis.ps1)?<SAS-TOKEN>"
       ],
       "commandToExecute": "powershell.exe -ExecutionPolicy Bypass -File installiis.ps1"
     }

@@ -17,7 +17,7 @@ Målet med labben var att migrera en webbapplikation till Azure App Service (Paa
 Deployment slots gör det möjligt att driftsätta och verifiera ny kod i en isolerad miljö innan den exponeras för slutanvändare:
 1. Gick till appens blad under **Deployment** > **Deployment slots** > **Add Slot**.
 2. Skapade en ny slot med namnet `staging`.
-3. Noterade att staging-sloten får en unik URL (t.ex. `spartuspantus-staging.azurewebsites.net`), vilket möjliggör dedikerad testning och förvärmning (*pre-warming*) av applikationen före produktionssättning.
+3. Noterade att staging-sloten får en unik URL (t.ex. `sparta-staging.azurewebsites.net`), vilket möjliggör dedikerad testning och förvärmning (*pre-warming*) av applikationen före produktionssättning.
 
 ### Task 3: Konfigurera kontinuerlig driftsättning (CI/CD)
 Kopplade källkodshanteringen till GitHub Actions:
