@@ -34,7 +34,7 @@ Kopplade ihop applikationssäkerhetsgrupper (ASG) med nätverkssäkerhetsgrupper
 
 ### Task 4: Konfigurera Public och Private DNS Zones
 1. **Public DNS Zone:**
-   * Skapade en publik DNS-zon (`hydroscand.se`).
+   * Skapade en publik DNS-zon (`contoso.se`).
    * Lade till ett Record Set av typen **A** som pekar mot webbserverns publika IP-adress.
    * Testade uppslagningen lokalt via `nslookup` mot en av de tilldelade Azure DNS-namnservrarna och fick korrekt IP-svar.
    > **Viktigt:** Att skapa en publik DNS-zon i en Azure-prenumeration innebär enbart att ett zon-objekt skapas. Det validerar inte ägandeskap och leder inte automatiskt internettrafik dit förrän domänens registrar delegerats till Azures namnservrar.

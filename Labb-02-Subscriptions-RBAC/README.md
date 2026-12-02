@@ -39,7 +39,7 @@ Custom roles i Azure definieras med ett JSON-objekt som i huvudsak består av `a
     "roleName": "Custom Support Request",
     "description": "A custom contributor role for support requests",
     "assignableScopes": [
-      "/subscriptions/adfb6c32-c116-4e65-a163-ee1fc3700933"
+      "/subscriptions/<SubscriptionID>"
     ],
     "permissions": [
       {
