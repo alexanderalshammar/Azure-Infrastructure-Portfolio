@@ -30,13 +30,14 @@ Välkommen till mitt labbarkiv! Parallellt med min praktik på Hydroscand Group 
 ## Takeaways från projektet
 
 - **Strukturerad nätverksdesign:** En genomtänkt grund är avgörande i molnet – planera alltid adressutrymme först, därefter subnät, sedan säkerhetslager (NSG/ASG) och sist konnektivitet (Peering/UDR/DNS).
-- **Automatisering & IaC:** Genom att kombinera Bicep/ARM-mallar med CI/CD (GitHub Actions) och händelsestyrd automatisering (Functions + Managed Identities) blir infrastrukturen reproducerbar, skalbar och fri från hårdkodade hemligheter.
-- **Resiliens och styrning i lager:** Hög tillgänglighet och kontroll kräver rätt verktyg på rätt nivå – från RBAC och Azure Policy för styrning, till Availability Zones, VMSS, Backup och Site Recovery för driftsäkerhet och katastrofåterställning.
+- **Automatisering & IaC:**
+Använde PowerShell tillsammans med Bicep- och ARM-mallar för att driftsätta och testa infrastruktur med kod, samt Managed Identities för att undvika hårdkodade lösenord och nycklar.
+- **Resilience och styrning i flera lager:** Hög tillgänglighet och kontroll kräver rätt verktyg på rätt nivå – från RBAC och Azure Policy för styrning, till Availability Zones, VMSS, Backup och Site Recovery för driftsäkerhet och katastrofåterställning.
 
 ---
 
 ## Kontakt & Info
 
 - **Certifiering:** AZ-104 – Microsoft Azure Administrator (Avklarad i oktober 2026)
-- **LinkedIn:** [Alexander Alshammar](#)
+- **LinkedIn:** [Alexander Alshammar](https://www.linkedin.com/in/alexander-alshammar-39b25814b/)
 - **Källor:** Praktiska scenarier inspirerade av och baserade på Microsoft Learn / AZ-104 utbildningsmaterial. Finns att hitta här https://github.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator
