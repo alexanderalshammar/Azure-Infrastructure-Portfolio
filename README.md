@@ -10,20 +10,20 @@ Välkommen till mitt labbarkiv! Parallellt med under tiden jag genomförde min p
 
 | Labb | Ämne | Fokusområde | Status | Dokumentation |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | Microsoft Entra ID | Identity & Access Management | ✅ Klar | [Visa Labb](./lab-01.md) |
-| **02** | Subscriptions & RBAC | Access Control & Least Privilege | ✅ Klar | [Visa Labb](./lab-02.md) |
-| **02B** | Azure Policy | Cloud Governance & Compliance | ✅ Klar | [Visa Labb](./lab-02b.md) |
-| **03** | ARM Templates & Bicep | Infrastructure as Code (IaC) | ✅ Klar | [Visa Labb](./lab-03.md) |
-| **04** | Virtual Networking (VNet, NSG, ASG & DNS) | Core Network Architecture | ✅ Klar | [Visa Labb](./lab-04.md) |
-| **05** | Intersite Connectivity (Peering & UDR) | Network Routing & Connectivity | ✅ Klar | [Visa Labb](./lab-05.md) |
-| **06** | Load Balancer & Application Gateway | Traffic Management (Layer 4 & 7) | ✅ Klar | [Visa Labb](./lab-06.md) |
-| **07** | Azure Storage & SAS | Storage & Data Protection | ✅ Klar | [Visa Labb](./lab-07.md) |
-| **08** | Virtual Machines & VMSS | Compute & Autoscaling | ✅ Klar | [Visa Labb](./lab-08.md) |
-| **09A** | Azure Web Apps & Deployment Slots | PaaS & CI/CD (GitHub Actions) | ✅ Klar | [Visa Labb](./lab-09a.md) |
-| **09B** | Azure Container Instances (ACI) | Event-Driven Serverless Automation | ✅ Klar | [Visa Labb](./lab-09b.md) |
-| **09C** | Azure Container Apps (ACA) | Serverless Microservices & Containers | ✅ Klar | [Visa Labb](./lab-09c.md) |
-| **10** | Azure Backup & Site Recovery (ASR) | Business Continuity & Disaster Recovery | ✅ Klar | [Visa Labb](./lab-10.md) |
-| **11** | Azure Monitor, Log Analytics & Alerts | Observability & KQL Telemetry | ✅ Klar | [Visa Labb](./lab-11.md) |
+| **01** | Microsoft Entra ID | Identity & Access Management | ✅ Klar | [Visa Labb](./labb-01.md) |
+| **02** | Subscriptions & RBAC | Access Control & Least Privilege | ✅ Klar | [Visa Labb](./labb-02.md) |
+| **02B** | Azure Policy | Cloud Governance & Compliance | ✅ Klar | [Visa Labb](./labb-02b.md) |
+| **03** | ARM Templates & Bicep | Infrastructure as Code (IaC) | ✅ Klar | [Visa Labb](./labb-03.md) |
+| **04** | Virtual Networking (VNet, NSG, ASG & DNS) | Core Network Architecture | ✅ Klar | [Visa Labb](./labb-04.md) |
+| **05** | Intersite Connectivity (Peering & UDR) | Network Routing & Connectivity | ✅ Klar | [Visa Labb](./labb-05.md) |
+| **06** | Load Balancer & Application Gateway | Traffic Management (Layer 4 & 7) | ✅ Klar | [Visa Labb](./labb-06.md) |
+| **07** | Azure Storage & SAS | Storage & Data Protection | ✅ Klar | [Visa Labb](./labb-07.md) |
+| **08** | Virtual Machines & VMSS | Compute & Autoscaling | ✅ Klar | [Visa Labb](./labb-08.md) |
+| **09A** | Azure Web Apps & Deployment Slots | PaaS & CI/CD (GitHub Actions) | ✅ Klar | [Visa Labb](./labb-09a.md) |
+| **09B** | Azure Container Instances (ACI) | Event-Driven Serverless Automation | ✅ Klar | [Visa Labb](./labb-09b.md) |
+| **09C** | Azure Container Apps (ACA) | Serverless Microservices & Containers | ✅ Klar | [Visa Labb](./labb-09c.md) |
+| **10** | Azure Backup & Site Recovery (ASR) | Business Continuity & Disaster Recovery | ✅ Klar | [Visa Labb](./labb-10.md) |
+| **11** | Azure Monitor, Log Analytics & Alerts | Observability & KQL Telemetry | ✅ Klar | [Visa Labb](./labb-11.md) |
 
 ---
 
