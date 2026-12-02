@@ -2,9 +2,6 @@
 
 Välkommen till mitt labbarkiv! Parallellt med min praktik på Hydroscand Group så genomförde jag denna fortsatta praktiska djupdykning i administration, arkitektur och drift av infrastruktur i Microsoft Azure. Här är min dokumention av jag mina labbar som har ett fokus på identitetshantering, nätverksarkitektur, lagring, skalbarhet, övervakning och styrning.
 
-Hela den här repositoryn är baserad på Microsofts officiella AZ-104 labbar som finns att hitta här : 
-https://github.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator
-
 **Mål:** Att bygga en djup teknisk konceptuell förståelse för hur man designar och driftsätter en funktionell molninfrastruktur i Azure. Jag beskriver varje labb övergripande med fokus på arkitektur, best practices och tekniska lärdomar snarare än steg-för-steg-instruktioner.
 
 ---
@@ -40,6 +37,6 @@ https://github.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator
 
 ## Kontakt & Info
 
-- **Certifiering:** AZ-104 – Microsoft Azure Administrator (Under utbildning 2026)
+- **Certifiering:** AZ-104 – Microsoft Azure Administrator (Avklarad i oktober 2026)
 - **LinkedIn:** [Alexander Alshammar](#)
-- **Källor:** Praktiska scenarier inspirerade av och baserade på Microsoft Learn / AZ-104 utbildningsmaterial.
+- **Källor:** Praktiska scenarier inspirerade av och baserade på Microsoft Learn / AZ-104 utbildningsmaterial. Finns att hitta här https://github.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator
