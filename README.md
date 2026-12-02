@@ -1,6 +1,9 @@
-# Azure Administrator Portfolio
+# Azure Administrator (AZ-104) Portfolio
 
 Välkommen till mitt labbarkiv! Parallellt med under tiden jag genomförde min praktik på Hydroscand så gjorde jag denna fortsatta praktiska djupdykning i administration, arkitektur och drift av infrastruktur i Microsoft Azure. Här är min dokumention av jag mina labbar som har ett fokus på identitetshantering, nätverksarkitektur, lagring, skalbarhet, övervakning och styrning.
+
+Hela den här repositoryn är baserad på Microsofts officiella AZ-104 labbar som finns att hitta här : 
+https://github.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator
 
 **Mål:** Att bygga en djup teknisk konceptuell förståelse för hur man designar och driftsätter en funktionell molninfrastruktur i Azure. Jag beskriver varje labb övergripande med fokus på arkitektur, best practices och tekniska lärdomar snarare än steg-för-steg-instruktioner.
 
